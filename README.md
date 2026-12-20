@@ -3,7 +3,7 @@
 Load in a Roblox executor:
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/dantesingh2001-boop/abhayy-yawrr-hub/main/abhayy_yawrr_hub.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/dantesingh2001-boop/abhayy-yawrr-hub/main/abhay_hub.lua"))()
 ```
 
 - Brand: abhay
